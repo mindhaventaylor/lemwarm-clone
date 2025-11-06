@@ -1,0 +1,51 @@
+
+> lemwarm-clone@0.1.0 build /workspace/lemwarm-clone
+> next build
+
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/20) ...
+   Generating static pages (5/20) 
+   Generating static pages (10/20) 
+   Generating static pages (15/20) 
+ ✓ Generating static pages (20/20)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    987 B          95.5 kB
+├ ○ /_not-found                          872 B            88 kB
+├ ƒ /api/auth/login                      0 B                0 B
+├ ƒ /api/auth/logout                     0 B                0 B
+├ ƒ /api/auth/register                   0 B                0 B
+├ ƒ /api/billing/invoices                0 B                0 B
+├ ○ /api/billing/plans                   0 B                0 B
+├ ƒ /api/billing/subscription            0 B                0 B
+├ ƒ /api/dashboard/analytics             0 B                0 B
+├ ƒ /api/email/accounts                  0 B                0 B
+├ ƒ /api/onboarding/progress             0 B                0 B
+├ ƒ /api/user/profile                    0 B                0 B
+├ ○ /billing                             2.64 kB        97.2 kB
+├ ○ /dashboard                           3.62 kB        98.2 kB
+├ ○ /login                               2.91 kB        97.5 kB
+├ ○ /register                            3.23 kB        97.8 kB
+└ ○ /settings                            2.84 kB        97.4 kB
++ First Load JS shared by all            87.1 kB
+  ├ chunks/718-45a2c2adaca5dba2.js       31.5 kB
+  ├ chunks/adf821aa-cfb4714ac268a614.js  53.7 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

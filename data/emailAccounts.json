@@ -1,0 +1,80 @@
+[
+  {
+    "id": "email_001",
+    "userId": "user_001",
+    "email": "caio@techsolutions.com",
+    "provider": "Google Workspace",
+    "status": "active",
+    "connected": true,
+    "warmupStatus": "in_progress",
+    "warmupProgress": 65,
+    "deliverabilityScore": 87,
+    "dnsRecords": {
+      "spf": { "status": "valid", "value": "v=spf1 include:_spf.google.com ~all" },
+      "dkim": { "status": "valid", "selector": "google" },
+      "dmarc": { "status": "valid", "policy": "quarantine" },
+      "mx": { "status": "valid", "records": ["mx.google.com"] }
+    },
+    "stats": {
+      "emailsSent": 1250,
+      "emailsReceived": 980,
+      "openRate": 45.2,
+      "replyRate": 12.5,
+      "bounceRate": 1.2
+    },
+    "connectedAt": "2025-01-15T12:00:00Z",
+    "lastWarmupEmail": "2025-11-05T18:30:00Z"
+  },
+  {
+    "id": "email_002",
+    "userId": "user_001",
+    "email": "support@techsolutions.com",
+    "provider": "Microsoft 365",
+    "status": "active",
+    "connected": true,
+    "warmupStatus": "completed",
+    "warmupProgress": 100,
+    "deliverabilityScore": 92,
+    "dnsRecords": {
+      "spf": { "status": "valid", "value": "v=spf1 include:spf.protection.outlook.com ~all" },
+      "dkim": { "status": "valid", "selector": "selector1" },
+      "dmarc": { "status": "valid", "policy": "reject" },
+      "mx": { "status": "valid", "records": ["techsolutions-com.mail.protection.outlook.com"] }
+    },
+    "stats": {
+      "emailsSent": 2800,
+      "emailsReceived": 2350,
+      "openRate": 52.8,
+      "replyRate": 18.3,
+      "bounceRate": 0.8
+    },
+    "connectedAt": "2025-01-16T10:00:00Z",
+    "lastWarmupEmail": "2025-11-05T20:15:00Z"
+  },
+  {
+    "id": "email_003",
+    "userId": "user_002",
+    "email": "john@marketingagency.com",
+    "provider": "Google Workspace",
+    "status": "active",
+    "connected": true,
+    "warmupStatus": "starting",
+    "warmupProgress": 15,
+    "deliverabilityScore": 72,
+    "dnsRecords": {
+      "spf": { "status": "valid", "value": "v=spf1 include:_spf.google.com ~all" },
+      "dkim": { "status": "warning", "selector": "google" },
+      "dmarc": { "status": "missing", "policy": null },
+      "mx": { "status": "valid", "records": ["mx.google.com"] }
+    },
+    "stats": {
+      "emailsSent": 180,
+      "emailsReceived": 95,
+      "openRate": 38.5,
+      "replyRate": 8.2,
+      "bounceRate": 2.1
+    },
+    "connectedAt": "2025-02-01T14:00:00Z",
+    "lastWarmupEmail": "2025-11-05T16:45:00Z"
+  }
+]

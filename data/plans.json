@@ -1,0 +1,62 @@
+[
+  {
+    "id": "essential",
+    "name": "Essential",
+    "displayName": "Essential Plan",
+    "price": {
+      "monthly": 24,
+      "quarterly": 72,
+      "yearly": 288,
+      "currency": "USD"
+    },
+    "originalPrice": {
+      "monthly": 29
+    },
+    "popular": false,
+    "features": [
+      "Essential content email",
+      "DNS check",
+      "Deliverability score",
+      "Basic warm-up network",
+      "Email support",
+      "Standard reporting"
+    ],
+    "limits": {
+      "emailAccounts": 1,
+      "warmupEmails": 50,
+      "dailyVolume": 500
+    }
+  },
+  {
+    "id": "smart",
+    "name": "Smart",
+    "displayName": "Smart Plan",
+    "price": {
+      "monthly": 40,
+      "quarterly": 120,
+      "yearly": 480,
+      "currency": "USD"
+    },
+    "originalPrice": {
+      "monthly": 49
+    },
+    "popular": true,
+    "features": [
+      "All Essential features",
+      "Smart cluster",
+      "Smart content email",
+      "Enhanced deliverability monitoring",
+      "Industry-specific warm-up networks",
+      "Advanced DNS monitoring",
+      "Blacklist monitoring",
+      "Custom deliverability alerts",
+      "Priority support",
+      "Advanced analytics"
+    ],
+    "limits": {
+      "emailAccounts": 5,
+      "warmupEmails": 200,
+      "dailyVolume": 2000
+    }
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "user_001",
+    "email": "caiotagb@gmail.com",
+    "password": "$2a$10$0GjjHVMcBw42mw4twUacCuTxlacq1OlLcQGA3Gzf4DKkhxNtTKmry",
+    "firstName": "Caio",
+    "lastName": "Gomes Braga",
+    "fullName": "Caio Gomes Braga",
+    "role": "admin",
+    "emailVerified": true,
+    "phone": "+1-555-0123",
+    "whatsapp": "+1-555-9999",
+    "additionalEmail": "caio.braga@company.com",
+    "company": "Test Company LLC",
+    "createdAt": "2025-01-15T10:00:00Z",
+    "subscription": {
+      "plan": "smart",
+      "status": "active",
+      "billingCycle": "monthly",
+      "startDate": "2025-01-15T10:00:00Z",
+      "nextBillingDate": "2025-02-15T10:00:00Z",
+      "amount": 40
+    },
+    "onboarding": {
+      "emailVerified": true,
+      "planSelected": true,
+      "emailProviderConnected": true,
+      "warmupStarted": true,
+      "currentStep": 4
+    }
+  },
+  {
+    "id": "user_002",
+    "email": "john.doe@example.com",
+    "password": "$2a$10$XQq.gRzEqZ8xVZqXqZqXqOu9hqX8xVZqXqZqXqZqXqZqXqZqXqZqXq",
+    "firstName": "John",
+    "lastName": "Doe",
+    "fullName": "John Doe",
+    "role": "member",
+    "emailVerified": true,
+    "phone": "+1-555-0456",
+    "company": "Marketing Agency",
+    "createdAt": "2025-02-01T10:00:00Z",
+    "subscription": {
+      "plan": "essential",
+      "status": "active",
+      "billingCycle": "monthly",
+      "startDate": "2025-02-01T10:00:00Z",
+      "nextBillingDate": "2025-03-01T10:00:00Z",
+      "amount": 24
+    },
+    "onboarding": {
+      "emailVerified": true,
+      "planSelected": true,
+      "emailProviderConnected": false,
+      "warmupStarted": false,
+      "currentStep": 3
+    }
+  },
+  {
+    "id": "user_mhmee1uqkc5lgmmscbo",
+    "email": "test@example.com",
+    "password": "$2a$10$ugc0yRj52n6sT4ubkq23dOfPMum3HXDPoumY1OPIsvVyBlXMj9lXa",
+    "firstName": "Test",
+    "lastName": "User",
+    "fullName": "Test User",
+    "role": "member",
+    "emailVerified": false,
+    "company": "Test Company",
+    "createdAt": "2025-11-05T19:35:35.906Z",
+    "subscription": {
+      "plan": "essential",
+      "status": "trial",
+      "billingCycle": "monthly",
+      "startDate": "2025-11-05T19:35:35.906Z",
+      "nextBillingDate": "2025-12-05T19:35:35.906Z",
+      "amount": 0
+    },
+    "onboarding": {
+      "emailVerified": false,
+      "planSelected": false,
+      "emailProviderConnected": false,
+      "warmupStarted": false,
+      "currentStep": 1
+    },
+    "phone": "+1-555-9999",
+    "additionalEmail": "newemail@test.com",
+    "whatsapp": "+1-555-0123"
+  }
+]

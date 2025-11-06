@@ -1,0 +1,80 @@
+[
+  {
+    "id": "inv_001",
+    "userId": "user_001",
+    "invoiceNumber": "LW-2025-001234",
+    "date": "2025-01-15T10:00:00Z",
+    "dueDate": "2025-01-15T10:00:00Z",
+    "status": "paid",
+    "plan": "smart",
+    "billingCycle": "monthly",
+    "amount": 40,
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Smart Plan - Monthly Subscription",
+        "quantity": 1,
+        "unitPrice": 40,
+        "total": 40
+      }
+    ],
+    "subtotal": 40,
+    "tax": 0,
+    "total": 40,
+    "paidAt": "2025-01-15T10:05:00Z",
+    "paymentMethod": "card",
+    "cardLast4": "4242"
+  },
+  {
+    "id": "inv_002",
+    "userId": "user_001",
+    "invoiceNumber": "LW-2025-001456",
+    "date": "2025-02-15T10:00:00Z",
+    "dueDate": "2025-02-15T10:00:00Z",
+    "status": "paid",
+    "plan": "smart",
+    "billingCycle": "monthly",
+    "amount": 40,
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Smart Plan - Monthly Subscription",
+        "quantity": 1,
+        "unitPrice": 40,
+        "total": 40
+      }
+    ],
+    "subtotal": 40,
+    "tax": 0,
+    "total": 40,
+    "paidAt": "2025-02-15T10:02:00Z",
+    "paymentMethod": "card",
+    "cardLast4": "4242"
+  },
+  {
+    "id": "inv_003",
+    "userId": "user_002",
+    "invoiceNumber": "LW-2025-001567",
+    "date": "2025-02-01T10:00:00Z",
+    "dueDate": "2025-02-01T10:00:00Z",
+    "status": "paid",
+    "plan": "essential",
+    "billingCycle": "monthly",
+    "amount": 24,
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Essential Plan - Monthly Subscription",
+        "quantity": 1,
+        "unitPrice": 24,
+        "total": 24
+      }
+    ],
+    "subtotal": 24,
+    "tax": 0,
+    "total": 24,
+    "paidAt": "2025-02-01T10:03:00Z",
+    "paymentMethod": "card",
+    "cardLast4": "5555"
+  }
+]

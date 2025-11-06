@@ -1,0 +1,103 @@
+
+> lemwarm-clone@0.1.0 build /workspace/lemwarm-clone
+> next build
+
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./app/api/billing/invoices/route.ts
+Error: 
+  [31mx[0m Expected ',', got '('
+    ,-[[36;1;4m/workspace/lemwarm-clone/app/api/billing/invoices/route.ts[0m:32:1]
+ [2m32[0m |   }
+ [2m33[0m | }
+ [2m34[0m | 
+ [2m35[0m | export { withAuth(GET) as GET };
+    : [31;1m                 ^[0m
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/api/billing/invoices/route.ts
+
+./app/api/billing/subscription/route.ts
+Error: 
+  [31mx[0m Expected ',', got '('
+     ,-[[36;1;4m/workspace/lemwarm-clone/app/api/billing/subscription/route.ts[0m:121:1]
+ [2m121[0m |   }
+ [2m122[0m | }
+ [2m123[0m | 
+ [2m124[0m | export { withAuth(GET) as GET, withAuth(PUT) as PUT };
+     : [31;1m                 ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/api/billing/subscription/route.ts
+
+./app/api/dashboard/analytics/route.ts
+Error: 
+  [31mx[0m Expected ',', got '('
+     ,-[[36;1;4m/workspace/lemwarm-clone/app/api/dashboard/analytics/route.ts[0m:113:1]
+ [2m113[0m |   }
+ [2m114[0m | }
+ [2m115[0m | 
+ [2m116[0m | export { withAuth(GET) as GET };
+     : [31;1m                 ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/api/dashboard/analytics/route.ts
+
+./app/api/email/accounts/route.ts
+Error: 
+  [31mx[0m Expected ',', got '('
+    ,-[[36;1;4m/workspace/lemwarm-clone/app/api/email/accounts/route.ts[0m:91:1]
+ [2m91[0m |   }
+ [2m92[0m | }
+ [2m93[0m | 
+ [2m94[0m | export { withAuth(GET) as GET, withAuth(POST) as POST };
+    : [31;1m                 ^[0m
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/api/email/accounts/route.ts
+
+./app/api/onboarding/progress/route.ts
+Error: 
+  [31mx[0m Expected ',', got '('
+    ,-[[36;1;4m/workspace/lemwarm-clone/app/api/onboarding/progress/route.ts[0m:91:1]
+ [2m91[0m |   }
+ [2m92[0m | }
+ [2m93[0m | 
+ [2m94[0m | export { withAuth(GET) as GET, withAuth(PUT) as PUT };
+    : [31;1m                 ^[0m
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/api/onboarding/progress/route.ts
+
+
+> Build failed because of webpack errors
+ ELIFECYCLE  Command failed with exit code 1.

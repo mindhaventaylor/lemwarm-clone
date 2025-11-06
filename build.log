@@ -1,0 +1,13 @@
+
+> lemwarm-clone@0.1.0 build /workspace/lemwarm-clone
+> next build
+
+
+> Build error occurred
+Error: Configuring Next.js via 'next.config.ts' is not supported. Please replace the file with 'next.config.js' or 'next.config.mjs'.
+    at loadConfig (/tmp/lemwarm-clone/.pnpm/next@14.2.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/server/config.js:787:19)
+    at async Span.traceAsyncFn (/tmp/lemwarm-clone/.pnpm/next@14.2.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/trace/trace.js:154:20)
+    at async /tmp/lemwarm-clone/.pnpm/next@14.2.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/index.js:372:28
+    at async Span.traceAsyncFn (/tmp/lemwarm-clone/.pnpm/next@14.2.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/trace/trace.js:154:20)
+    at async build (/tmp/lemwarm-clone/.pnpm/next@14.2.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next/dist/build/index.js:366:9)
+ ELIFECYCLE  Command failed with exit code 1.
